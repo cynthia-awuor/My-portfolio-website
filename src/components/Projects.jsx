@@ -1,6 +1,6 @@
 // components/Projects.jsx
 import { ExternalLink, Github } from 'lucide-react';
-
+// Force deployment update-icons changed
 const Projects = () => {
   const projects = [
     {
