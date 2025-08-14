@@ -7,7 +7,7 @@ const Projects = () => {
       title: 'Huduma Voice platform',
       description: 'Full-stack voice platform solution with React, Node.js, and NLP integration. Features include user authentication, product management, and secure payments.',
       tech: ['React', 'Node.js', 'MySQL', 'Tailwind.css'],
-      image: '🛒',
+      image: '🎤',
       demoLink: 'https://react-project-i1g4.vercel.app/',
       githubLink: 'https://github.com/cynthia-awuor/react-project.git',
       featured: true
@@ -16,7 +16,7 @@ const Projects = () => {
       title: 'Huduma Multilingual USSD',
       description: 'Huduma Multilingual USSD – A USSD platform offering Finance, Health, Agriculture, and Transport services in Kiswahili, Kikuyu, Luo, and Kamba, with offline access ',
       tech: ['React', 'Node.js', 'MySQL', 'Express.js'],
-      image: '📊',
+      image: '📱',
       demoLink: 'https://your-demo-link.com',
       githubLink: 'https://github.com/cynthia-awuor/USSD-project.git',
       featured: true
@@ -25,7 +25,7 @@ const Projects = () => {
       title: 'Portfolio Website',
       description: 'Modern, responsive portfolio website built with React and Tailwind CSS, featuring smooth animations and glassmorphism design.',
       tech: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
-      image: '💼',
+      image: '👩‍💻',
       demoLink: 'https://your-portfolio.com',
       githubLink: 'https://github.com/your-username/portfolio',
       featured: false
@@ -38,7 +38,7 @@ const Projects = () => {
       demoLink: 'https://your-demo-link.com',
       githubLink: 'https://github.com/your-username/weather-app',
       featured: false
-    },
+    }, 
     {
       title: 'Chat Application',
       description: 'Real-time chat application with multiple rooms, file sharing, and end-to-end encryption for secure communication.',
