@@ -33,7 +33,7 @@ const Home = () => {
         <div className={`space-y-8 transition-all duration-1000 ${isVisible ? 'translate-x-0 opacity-100' : '-translate-x-10 opacity-0'}`}>
           <div className="space-y-4">
             <div className="inline-block px-4 py-2 rounded-full bg-gradient-to-r from-purple-500/20 to-pink-500/20 border border-purple-500/30 backdrop-blur-sm">
-              <span className="text-sm font-medium text-purple-300">👋 Welcome to my portfolio</span>
+              <span className="text-sm font-medium text-purple-300"> Welcome to my portfolio</span>
             </div>
             
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
@@ -89,13 +89,13 @@ const Home = () => {
               </div>
             </div>
             
-            {/* Floating elements */}
+            {/* Floating elements 
             <div className="absolute -top-4 -right-4 w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-2xl animate-bounce delay-1000">
               ⚡
             </div>
             <div className="absolute -bottom-4 -left-4 w-12 h-12 bg-gradient-to-r from-green-400 to-blue-400 rounded-full flex items-center justify-center text-xl animate-bounce delay-500">
               🚀
-            </div>
+            </div>*/}
           </div>
         </div>
       </div>
